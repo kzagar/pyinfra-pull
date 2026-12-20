@@ -1,0 +1,25 @@
+[paths]
+scan = ["connectors", "pull", "docs", "tests"]
+ignore = [".git", ".venv", "__pycache__", "dist", "build"]
+db = ".reqtrace/db.json"
+
+[[types]]
+prefix = "REQ-"
+item_type = "Requirement"
+requirement_type = "Functional"
+
+[[types]]
+prefix = "ARC-"
+item_type = "Architecture"
+
+[[types]]
+prefix = "IMP-"
+item_type = "Implementation"
+
+[[types]]
+prefix = "UT-"
+item_type = "Test"
+
+[[types]]
+prefix = "IT-"
+item_type = "Test"

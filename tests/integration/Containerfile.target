@@ -1,0 +1,9 @@
+FROM debian:bookworm-slim
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends openssh-client openssh-server \
+    && rm -rf /var/lib/apt/lists/* \
+    && mkdir -p /run/sshd /root/.ssh
+
+COPY pull/pull-agent.sh /usr/local/bin/pull-agent.sh
+RUN chmod +x /usr/local/bin/pull-agent.sh

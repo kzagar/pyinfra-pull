@@ -1,0 +1,24 @@
+FROM python:3.12-slim
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends openssh-server util-linux \
+    && rm -rf /var/lib/apt/lists/* \
+    && mkdir -p /run/sshd
+
+RUN pip install --no-cache-dir pyinfra
+
+RUN useradd -m -s /bin/sh pyinfra \
+    && mkdir -p /home/pyinfra/.ssh /opt/pyinfra-deploy /var/lib/pyinfra-pull/staging /var/lock \
+    && chown -R pyinfra:pyinfra /home/pyinfra/.ssh /var/lib/pyinfra-pull /var/lock
+
+COPY pyproject.toml /opt/pyinfra-pull/pyproject.toml
+COPY connectors /opt/pyinfra-pull/connectors
+RUN pip install --no-cache-dir /opt/pyinfra-pull
+COPY pull/ssh-dispatch.sh /usr/local/bin/ssh-dispatch.sh
+COPY tests/integration/deploy.py /opt/pyinfra-deploy/deploy.py
+COPY tests/integration/templates /opt/pyinfra-deploy/templates
+RUN chmod +x /usr/local/bin/ssh-dispatch.sh \
+    && dd if=/dev/urandom of=/opt/pyinfra-deploy/large.bin bs=1024 count=128 2>/dev/null
+
+EXPOSE 22
+CMD ["/usr/sbin/sshd", "-D", "-e"]

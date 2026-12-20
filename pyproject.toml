@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyinfra-pull"
+version = "0.1.0"
+dependencies = ["pyinfra"]
+
+[project.entry-points."pyinfra.connectors"]
+stdio = "connectors.stdio:StdioConnector"
+
+[tool.setuptools.packages.find]
+include = ["connectors*"]

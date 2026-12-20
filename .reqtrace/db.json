@@ -1,0 +1,427 @@
+{
+  "items": {
+    "ARC-bazol": {
+      "id": "ARC-bazol",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Binary-Safe Length-Prefixed Framing & Handshake <a id=\"ARC-bazol\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 167,
+        "end": 206
+      },
+      "derived_from": [
+        "REQ-nuzuk"
+      ]
+    },
+    "ARC-bozoz": {
+      "id": "ARC-bozoz",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Per-Session Staging & Secret Isolation Boundary <a id=\"ARC-bozoz\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 134,
+        "end": 165
+      },
+      "derived_from": [
+        "REQ-musur",
+        "REQ-vokup"
+      ]
+    },
+    "ARC-dokat": {
+      "id": "ARC-dokat",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "`StdioConnector` Core & Session Lifecycle (`connectors/stdio.py`) <a id=\"ARC-dokat\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 243,
+        "end": 275
+      },
+      "derived_from": [
+        "REQ-vukuh",
+        "REQ-nuzuk",
+        "REQ-hihud",
+        "REQ-horih"
+      ]
+    },
+    "ARC-fisok": {
+      "id": "ARC-fisok",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Stream Isolation (`fd 1 -> fd 2`) & `_LineDemuxWriter` <a id=\"ARC-fisok\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 277,
+        "end": 307
+      },
+      "derived_from": [
+        "REQ-lujum",
+        "REQ-nikub"
+      ]
+    },
+    "ARC-fojaf": {
+      "id": "ARC-fojaf",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Wire Protocol Operations (`EXEC`, `PUT_*`, `GET_*`, `BYE`, `ERR`) <a id=\"ARC-fojaf\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 208,
+        "end": 241
+      },
+      "derived_from": [
+        "REQ-hihud",
+        "REQ-tiluj",
+        "REQ-vokup",
+        "REQ-horih"
+      ]
+    },
+    "ARC-hofar": {
+      "id": "ARC-hofar",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Reverse-Pull SSH Topology & Channel Separation <a id=\"ARC-hofar\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 37,
+        "end": 91
+      },
+      "derived_from": [
+        "REQ-vukuh",
+        "REQ-pojon",
+        "REQ-lujum"
+      ]
+    },
+    "ARC-linuz": {
+      "id": "ARC-linuz",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Windows PowerShell Agent (`pull/pull-agent.ps1`) <a id=\"ARC-linuz\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 429,
+        "end": 480
+      },
+      "derived_from": [
+        "REQ-pojon",
+        "REQ-zavop",
+        "REQ-hihud",
+        "REQ-tiluj",
+        "REQ-horih",
+        "REQ-lujum"
+      ]
+    },
+    "ARC-nisur": {
+      "id": "ARC-nisur",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "POSIX `sh` Agent (`pull/pull-agent.sh`) <a id=\"ARC-nisur\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 381,
+        "end": 427
+      },
+      "derived_from": [
+        "REQ-pojon",
+        "REQ-nipom",
+        "REQ-hihud",
+        "REQ-tiluj",
+        "REQ-vokup",
+        "REQ-horih",
+        "REQ-lujum"
+      ]
+    },
+    "ARC-nosun": {
+      "id": "ARC-nosun",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Python Packaging & Connector Entry Point (`pyproject.toml`) <a id=\"ARC-nosun\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 482,
+        "end": 542
+      },
+      "derived_from": [
+        "REQ-nimig"
+      ]
+    },
+    "ARC-rudah": {
+      "id": "ARC-rudah",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Dynamic Transport Selection & SFTP Fallback <a id=\"ARC-rudah\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 330,
+        "end": 379
+      },
+      "derived_from": [
+        "REQ-tiluj",
+        "REQ-vokup",
+        "REQ-tonun",
+        "REQ-musur"
+      ]
+    },
+    "ARC-vilur": {
+      "id": "ARC-vilur",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Greenlet-Safe Frame Serialization (`FrameLock`) <a id=\"ARC-vilur\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 309,
+        "end": 328
+      },
+      "derived_from": [
+        "REQ-nikub"
+      ]
+    },
+    "ARC-zizuz": {
+      "id": "ARC-zizuz",
+      "item_type": "Architecture",
+      "requirement_type": null,
+      "title": "Forced-Command Dispatcher (`pull/ssh-dispatch.sh`) <a id=\"ARC-zizuz\"></a>",
+      "file_path": "docs/architecture.md",
+      "line_range": {
+        "start": 93,
+        "end": 132
+      },
+      "derived_from": [
+        "REQ-kobuz",
+        "REQ-nilig",
+        "REQ-nuziv",
+        "REQ-musur"
+      ]
+    },
+    "REQ-hihud": {
+      "id": "REQ-hihud",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Remote Command Execution (`EXEC`) <a id=\"REQ-hihud\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 126,
+        "end": 138
+      },
+      "derived_from": [
+        "REQ-nuzuk"
+      ]
+    },
+    "REQ-horih": {
+      "id": "REQ-horih",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Session Termination & Error Reporting (`BYE` & `ERR`) <a id=\"REQ-horih\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 168,
+        "end": 184
+      },
+      "derived_from": [
+        "REQ-nuzuk"
+      ]
+    },
+    "REQ-kobuz": {
+      "id": "REQ-kobuz",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Forced-Command Identity Binding <a id=\"REQ-kobuz\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 55,
+        "end": 66
+      },
+      "derived_from": []
+    },
+    "REQ-lujum": {
+      "id": "REQ-lujum",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Stream Isolation & Channel Separation <a id=\"REQ-lujum\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 37,
+        "end": 53
+      },
+      "derived_from": [
+        "REQ-vukuh"
+      ]
+    },
+    "REQ-musur": {
+      "id": "REQ-musur",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "No Persistent Secrets on Target <a id=\"REQ-musur\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 96,
+        "end": 111
+      },
+      "derived_from": []
+    },
+    "REQ-nikub": {
+      "id": "REQ-nikub",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Greenlet-Safe Frame Serialization & Stream Demuxing <a id=\"REQ-nikub\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 199,
+        "end": 211
+      },
+      "derived_from": [
+        "REQ-lujum"
+      ]
+    },
+    "REQ-nilig": {
+      "id": "REQ-nilig",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Forced-Command Routing <a id=\"REQ-nilig\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 68,
+        "end": 80
+      },
+      "derived_from": [
+        "REQ-kobuz"
+      ]
+    },
+    "REQ-nimig": {
+      "id": "REQ-nimig",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Packaging & Entry Point <a id=\"REQ-nimig\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 186,
+        "end": 197
+      },
+      "derived_from": []
+    },
+    "REQ-nipom": {
+      "id": "REQ-nipom",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "POSIX `sh` Agent (`pull-agent.sh`) <a id=\"REQ-nipom\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 231,
+        "end": 243
+      },
+      "derived_from": [
+        "REQ-pojon"
+      ]
+    },
+    "REQ-nuziv": {
+      "id": "REQ-nuziv",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Single-Run Locking <a id=\"REQ-nuziv\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 82,
+        "end": 94
+      },
+      "derived_from": [
+        "REQ-nilig"
+      ]
+    },
+    "REQ-nuzuk": {
+      "id": "REQ-nuzuk",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Binary-Safe Framing & Handshake <a id=\"REQ-nuzuk\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 113,
+        "end": 124
+      },
+      "derived_from": []
+    },
+    "REQ-pojon": {
+      "id": "REQ-pojon",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Minimal Target Dependencies <a id=\"REQ-pojon\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 23,
+        "end": 35
+      },
+      "derived_from": [
+        "REQ-vukuh"
+      ]
+    },
+    "REQ-tiluj": {
+      "id": "REQ-tiluj",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Inline File Transfer (`PUT_INLINE` & `GET_INLINE`) <a id=\"REQ-tiluj\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 140,
+        "end": 152
+      },
+      "derived_from": [
+        "REQ-nuzuk"
+      ]
+    },
+    "REQ-tonun": {
+      "id": "REQ-tonun",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Dynamic Transport Selection & SFTP Fallback <a id=\"REQ-tonun\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 213,
+        "end": 229
+      },
+      "derived_from": [
+        "REQ-vokup"
+      ]
+    },
+    "REQ-vokup": {
+      "id": "REQ-vokup",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "SFTP Offloaded File Transfer (`PUT_SFTP` & `GET_SFTP`) <a id=\"REQ-vokup\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 154,
+        "end": 166
+      },
+      "derived_from": [
+        "REQ-nuzuk"
+      ]
+    },
+    "REQ-vukuh": {
+      "id": "REQ-vukuh",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Reverse-Pull SSH Connection Model <a id=\"REQ-vukuh\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 10,
+        "end": 21
+      },
+      "derived_from": []
+    },
+    "REQ-zavop": {
+      "id": "REQ-zavop",
+      "item_type": "Requirement",
+      "requirement_type": "Functional",
+      "title": "Windows PowerShell Agent (`pull-agent.ps1`) <a id=\"REQ-zavop\"></a>",
+      "file_path": "docs/requirements.md",
+      "line_range": {
+        "start": 245,
+        "end": 256
+      },
+      "derived_from": [
+        "REQ-pojon"
+      ]
+    }
+  }
+}
