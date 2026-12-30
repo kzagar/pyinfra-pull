@@ -20,7 +20,7 @@ jobs:
       - name: Run tests
         run: |
           if [ -d tests ]; then
-            uv run pytest
+            uv run --with pytest pytest
           else
             echo "No tests/ directory"
           fi
